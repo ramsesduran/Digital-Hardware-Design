@@ -1,0 +1,617 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/39350/Desktop/progetto VHDL/SIM
+vAPB_4PWM
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1733812437
+!i10b 1
+!s100 E@32bJLm_KEOgnOM6Bmn13
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IaN]I9_[>JDkGkjU]hd_HC3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z3 dC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC
+w1733812297
+8C:/Users/39350/Desktop/magistrale/lab of digital electronic/ESERCIZI/ESERCIZI/EXERCISE8/apb_4pwm/apb_4pwm.sv
+FC:/Users/39350/Desktop/magistrale/lab of digital electronic/ESERCIZI/ESERCIZI/EXERCISE8/apb_4pwm/apb_4pwm.sv
+!i122 719
+L0 1 59
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1733812437.000000
+!s107 C:/Users/39350/Desktop/magistrale/lab of digital electronic/ESERCIZI/ESERCIZI/EXERCISE8/apb_4pwm/apb_4pwm.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/magistrale/lab of digital electronic/ESERCIZI/ESERCIZI/EXERCISE8/apb_4pwm/apb_4pwm.sv|
+!i113 1
+Z5 o-work work -sv
+Z6 tCvgOpt 0
+n@a@p@b_4@p@w@m
+YAPB_BUS
+R0
+Z7 !s110 1734342405
+!i10b 1
+!s100 lhMiRAPBlN75Pz^?WiW6V1
+R1
+IPoZaL>n9Vl1diTeK6P4Tz0
+R2
+S1
+R3
+w1733803754
+8C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\APB_MUL\apb_node_include.sv
+FC:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\APB_MUL\apb_node_include.sv
+!i122 1422
+L0 10 0
+R4
+r1
+!s85 0
+31
+Z8 !s108 1734342404.000000
+Z9 !s107 C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\APB_MUL\apb_node_include.sv|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node_wrap.sv|
+Z10 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node_wrap.sv|
+!i113 1
+R5
+R6
+n@a@p@b_@b@u@s
+vapb_node
+R0
+!s110 1734342404
+!i10b 1
+!s100 ibJ:Z3_a7>YYFJZZNcZNk2
+R1
+IN`M8Xij:04NlKU]RzN]zR2
+R2
+S1
+R3
+w1733803522
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node.sv
+!i122 1420
+L0 2 64
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node.sv|
+!i113 1
+R5
+R6
+vapb_node_wrap
+R0
+R7
+!i10b 1
+!s100 3Te]Q@jXUzPQjcb5f]B@F1
+R1
+ITYRSREjfD[6]MielNJiCQ0
+R2
+S1
+R3
+w1733874370
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node_wrap.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_node_wrap.sv
+!i122 1422
+L0 3 81
+R4
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R5
+R6
+vAPB_PWM
+R0
+R7
+!i10b 1
+!s100 X7ZYmNB51hb]1=7HJKQc22
+R1
+I2oANH7mi0GOYednh9h@ae3
+R2
+S1
+R3
+w1733875460
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm.sv
+!i122 1423
+L0 1 202
+R4
+r1
+!s85 0
+31
+Z11 !s108 1734342405.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm.sv|
+!i113 1
+R5
+R6
+n@a@p@b_@p@w@m
+vAPB_PWM4
+R0
+!s110 1733811936
+!i10b 1
+!s100 m0?QPLYd_A5TeRJioW`[b0
+R1
+ITFgh6idmaSi6dGceOj5oi0
+R2
+S1
+R3
+w1733804863
+8C:/Users/39350/Desktop/lab/apb_4pwm/apb_4pwm.sv
+FC:/Users/39350/Desktop/lab/apb_4pwm/apb_4pwm.sv
+!i122 691
+L0 1 64
+R4
+r1
+!s85 0
+31
+!s108 1733811936.000000
+!s107 C:/Users/39350/Desktop/lab/apb_4pwm/apb_4pwm.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/lab/apb_4pwm/apb_4pwm.sv|
+!i113 1
+R5
+R6
+n@a@p@b_@p@w@m4
+vapb_pwm_wrap
+R0
+R7
+!i10b 1
+!s100 H]ECo6jIfCHB1B2YmH<8=0
+R1
+IdhSmm2BiiliYaMYk>mglm3
+R2
+S1
+R3
+w1733769594
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm_wrap.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm_wrap.sv
+!i122 1424
+Z12 L0 2 26
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm_wrap.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_pwm_wrap.sv|
+!i113 1
+R5
+R6
+vAPB_SERIAL_MUL
+R0
+!s110 1734342424
+!i10b 1
+!s100 J8aG`8cL;7M[Bo=b^T7RG0
+R1
+I7LDKcP>48IgU8mmJUU>ZK3
+R2
+S1
+R3
+w1734329764
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/mul.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/mul.sv
+!i122 1428
+L0 1 246
+R4
+r1
+!s85 0
+31
+!s108 1734342424.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/mul.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/mul.sv|
+!i113 1
+R5
+R6
+n@a@p@b_@s@e@r@i@a@l_@m@u@l
+vAPB_SERIAL_PWM
+R0
+R7
+!i10b 1
+!s100 5bA82dGPPbKim1kDmjmjb1
+R1
+I_>XeRI8En^9^0[GAeZKah3
+R2
+S1
+R3
+w1733874703
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm.sv
+!i122 1425
+L0 1 68
+R4
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm.sv|
+!i113 1
+R5
+R6
+n@a@p@b_@s@e@r@i@a@l_@p@w@m
+vapb_serial_wrap
+R0
+!s110 1734342417
+!i10b 1
+!s100 7XI1ALR=z5zPG[7Z3=hRZ2
+R1
+I>@9z_>VGZWbh`Wn2Y5_5f2
+R2
+S1
+R3
+w1733774900
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_wrap.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_wrap.sv
+!i122 1427
+R12
+R4
+r1
+!s85 0
+31
+!s108 1734342417.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_wrap.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_wrap.sv|
+!i113 1
+R5
+R6
+vfull_adder
+R0
+Z13 !s110 1734089153
+!i10b 1
+!s100 jVlbA]FZhOJYNd=TQZRVZ3
+R1
+I_fmJANiYZF7^FEW@9_>I33
+R2
+S1
+R3
+Z14 w1727612014
+Z15 8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/ripple carry Adder/fulladder.sv
+Z16 FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/ripple carry Adder/fulladder.sv
+!i122 1148
+L0 18 15
+R4
+r1
+!s85 0
+31
+Z17 !s108 1734089152.000000
+Z18 !s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/ripple carry Adder/fulladder.sv|
+Z19 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/ripple carry Adder/fulladder.sv|
+!i113 1
+R5
+R6
+vgray_counter
+R0
+!s110 1734175825
+!i10b 1
+!s100 2ooJkH2K_B<SjUh<:S01o3
+R1
+IAMPQ?HDi<^^Gn@T8JDK?00
+R2
+S1
+R3
+w1734175817
+Z20 8C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\gray_couinter.svh
+Z21 FC:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\gray_couinter.svh
+!i122 1253
+L0 2 63
+R4
+r1
+!s85 0
+31
+!s108 1734175825.000000
+Z22 !s107 C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\gray_couinter.svh|
+Z23 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\gray_couinter.svh|
+!i113 1
+R5
+R6
+vgray_counter_tb
+R0
+Z24 !s110 1734176373
+!i10b 1
+!s100 FQ6MmJ7g^a[N^1m7FREKF3
+R1
+I5HzmjZlBn<>@UEED27@=D0
+R2
+S1
+R3
+w1734176142
+8C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\testbench.svh
+FC:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\testbench.svh
+!i122 1260
+L0 3 53
+R4
+r1
+!s85 0
+31
+!s108 1734176373.000000
+!s107 C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\testbench.svh|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:\Users\39350\Desktop\LAB OF DIGITAL ELECTRONIC\gray code counter\testbench.svh|
+!i113 1
+R5
+R6
+vhalf_adder
+R0
+R13
+!i10b 1
+!s100 H[WdkSfID4SdH[F<UjK0I0
+R1
+IUodjc?f][V0VPdMU<6@:70
+R2
+S1
+R3
+R14
+R15
+R16
+!i122 1148
+L0 2 14
+R4
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R5
+R6
+vout_counter
+R0
+R24
+!i10b 1
+!s100 gRT_=18eJbmBiTdln;dbh0
+R1
+I_<eW?XI2?TCEmPF8zTJCL3
+R2
+S1
+R3
+w1734176215
+R20
+R21
+!i122 1259
+L0 1 62
+R4
+r1
+!s85 0
+31
+!s108 1734176372.000000
+R22
+R23
+!i113 1
+R5
+R6
+vripple_carry_adder
+R0
+R13
+!i10b 1
+!s100 UP3zgn[99mWF<2=V9_em;1
+R1
+I:YoV=44__XaHWRgf4z8n00
+R2
+S1
+R3
+R14
+R15
+R16
+!i122 1148
+L0 35 29
+R4
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R5
+R6
+vserial_multiplier
+R0
+Z25 !s110 1734279503
+!i10b 1
+!s100 RE2_efQMoUd[m45>k`o=L0
+R1
+I018a5A9>D:J3?@G=?z<lH2
+R2
+S1
+R3
+w1734191576
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/mul.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/mul.sv
+!i122 1265
+L0 1 201
+R4
+r1
+!s85 0
+31
+Z26 !s108 1734279503.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/mul.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/mul.sv|
+!i113 1
+R5
+R6
+vshift_register
+R0
+!s110 1734092590
+!i10b 1
+!s100 9GNFD7eJa?9DBXBBPMomK0
+R1
+I30HNoKES>_89LKH`N^BGE3
+R2
+S1
+R3
+w1734092583
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/shift_register/Untitled-1.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/shift_register/Untitled-1.sv
+!i122 1160
+L0 2 40
+R4
+r1
+!s85 0
+31
+!s108 1734092590.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/shift_register/Untitled-1.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/shift_register/Untitled-1.sv|
+!i113 1
+R5
+R6
+Xstate_machine_svh_unit
+R0
+!s110 1734108228
+V7amR3fb_Sn9[:=dkzDo0N2
+r1
+!s85 0
+!i10b 1
+!s100 U`]VIB<E6ecXVV7L;1QTE0
+I7amR3fb_Sn9[:=dkzDo0N2
+!i103 1
+S1
+R3
+w1734108220
+Z27 8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/state_machine/state_machine.svh
+Z28 FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/state_machine/state_machine.svh
+!i122 1226
+L0 99 0
+R4
+31
+!s108 1734108228.000000
+Z29 !s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/state_machine/state_machine.svh|
+Z30 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/state_machine/state_machine.svh|
+!i113 1
+R5
+R6
+vtb_pwm
+R0
+!s110 1734109481
+!i10b 1
+!s100 _nX@YkPjeZeM^P8USlJO]1
+R1
+I3G9K2VJXKg_1DmYWUV9]P3
+R2
+S1
+R3
+w1733486901
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/pwd/tb_pwd.svh
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/pwd/tb_pwd.svh
+!i122 1235
+L0 3 137
+R4
+r1
+!s85 0
+31
+!s108 1734109481.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/pwd/tb_pwd.svh|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/pwd/tb_pwd.svh|
+!i113 1
+R5
+R6
+vtb_serial_multiplier
+R0
+R25
+!i10b 1
+!s100 6`CnQE]eYD9Az0J<[lPaX3
+R1
+I<Ff6ZQ0Q>ZK7jlkCh[1G^0
+R2
+S1
+R3
+w1734109259
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/tb_serial_mul.svh
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/tb_serial_mul.svh
+!i122 1266
+L0 3 105
+R4
+r1
+!s85 0
+31
+R26
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/tb_serial_mul.svh|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/mul/tb_serial_mul.svh|
+!i113 1
+R5
+R6
+vtestbench
+R0
+!s110 1734342407
+!i10b 1
+!s100 PWR>I2]1AA<iSMnbTCen=0
+R1
+ILSaDO94g:nRG>_NhD52S02
+R2
+S1
+R3
+w1734319219
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm_tb.sv
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm_tb.sv
+!i122 1426
+L0 1 161
+R4
+r1
+!s85 0
+31
+!s108 1734342407.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/APB_MUL/apb_serial_pwm_tb.sv|
+!i113 1
+R5
+R6
+vtraffic_light
+R0
+!s110 1734106747
+!i10b 1
+!s100 mZZDfQE6TX:OaUi2o?EA22
+R1
+I9c>iOQInkNP6R[=>i@]U61
+R2
+S1
+R3
+w1734106599
+8C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/traffic Light/Untitled-1.svh
+FC:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/traffic Light/Untitled-1.svh
+!i122 1219
+L0 1 83
+R4
+r1
+!s85 0
+31
+!s108 1734106746.000000
+!s107 C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/traffic Light/Untitled-1.svh|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/39350/Desktop/LAB OF DIGITAL ELECTRONIC/traffic Light/Untitled-1.svh|
+!i113 1
+R5
+R6
+vvending
+R0
+!s110 1734108478
+!i10b 1
+!s100 [M3^z80h0Il<;J3AXLB0C0
+R1
+I1S;BR^lk=`<_C8ScPoSXJ1
+R2
+S1
+R3
+w1734108470
+R27
+R28
+!i122 1228
+L0 1 63
+R4
+r1
+!s85 0
+31
+!s108 1734108478.000000
+R29
+R30
+!i113 1
+R5
+R6

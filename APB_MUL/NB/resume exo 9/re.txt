@@ -1,0 +1,24 @@
+1. Master et Slave :
+**Le master (généralement représenté par le testbench) est le module qui initie des transactions sur le bus. Il envoie des commandes et des données vers un esclave.
+**Le slave est le module qui répond aux commandes envoyées par le maître. C'est généralement un périphérique (comme un PWM ou un autre module) qui attend des commandes et renvoie des résultats en fonction des transactions.
+2. Le système avec 4 maîtres et 1 esclave :
+Voici ce qui semble être la configuration de l'exercice :
+
+4 maîtres APB peuvent exister dans le système, chacun représentant un module capable d'envoyer des commandes APB.
+1 esclave APB (géré par le testbench) peut choisir un maître parmi les 4 maîtres en fonction de l'adresse et de la commande envoyée. Cela implique que l'esclave peut répondre uniquement à un maître à la fois.
+3. Sélection du maître par l'esclave :
+L'architecture que vous mentionnez semble impliquer qu'il y ait une logique qui permet à l'esclave de sélectionner l'un des 4 maîtres selon certaines conditions. Cela pourrait être basé sur l'adresse envoyée par chaque maître, et l'esclave répondra au maître dont l'adresse correspond à sa plage d'adresses.
+
+4. Connexion entre maîtres et esclaves :
+Chaque maître est connecté à un esclave par le biais du bus APB, mais l'esclave doit gérer les interactions et décider quel maître doit recevoir les réponses.
+Par exemple :
+Si le maître 0 envoie une commande à une adresse appartenant à son espace d'adresses, l'esclave répond à ce maître.
+Si le maître 1 envoie une commande à une adresse différente, l'esclave répond au maître 1, et ainsi de suite.
+Cela signifie que l'esclave peut répondre à différents maîtres selon l'adresse cible, ce qui est géré par un nœud de routage (souvent une logique de sélection d'adresse).
+
+Résumé de l'architecture :
+Le testbench ou le master envoie des commandes via APB.
+Il y a 4 maîtres APB qui peuvent initier des transactions sur le bus.
+Le slave (esclave) reçoit les commandes et choisit lequel des 4 maîtres il doit répondre, en fonction de l'adresse envoyée.
+Chaque maître est connecté à l'esclave via un bus APB.
+Le module de sélection (nœud) choisit quel maître est autorisé à interagir avec l'esclave à un moment donné.

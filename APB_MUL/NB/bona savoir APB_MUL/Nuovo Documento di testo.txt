@@ -1,0 +1,4 @@
+Pourquoi cette plage (12'h00F) ?
+Choix pédagogique : Cette plage d’adresses peut être volontairement limitée à 16 adresses (0x000 à 0x00F) pour simplifier l'exercice ou illustrer la logique de gestion des erreurs.
+Simulation simplifiée : Une plage restreinte d'adresses permet de tester facilement le comportement du protocole APB sans gérer un grand espace d’adressage.
+Cas spécifique : Si votre esclave APB implémente une mémoire ou des registres accessibles uniquement sur cette plage, cette vérification empêche d'accéder à d'autres adresses.
